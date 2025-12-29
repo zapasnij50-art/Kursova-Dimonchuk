@@ -1,0 +1,285 @@
+/* SECTION 1 */
+.hero {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out; /* плавна зміна */
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  width: 550px;
+  color: #000;
+}
+
+.hero-content p {
+  color: #666;
+  margin: 10px 0 20px;
+}
+
+.btn-orange {
+  background: #ff782d;
+  color: #fff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* SECTION 2 */
+.categories {
+  text-align: center;
+  padding: 70px 0;
+}
+
+.categories-grid {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.cats-row--top {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+  width: 100%;
+}
+
+.cats-row--bottom {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+  padding: 0 10%;
+  box-sizing: border-box;
+}
+
+.cat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 34px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid rgb(201, 201, 201);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.categories-grid .cat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 34px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid rgb(201, 201, 201);
+}
+
+.categories-grid .cat-card img {
+  width: 100%;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.categories-grid .cat-card h3 {
+  margin: 15px 0 15px;
+  color: #000;
+}
+
+.categories-grid .cat-card p {
+  color: #666;
+}
+
+.categories-grid .cat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 15px 2px #aaaaaa;
+}
+
+.categories-grid .cat-card:hover h3 {
+  color: #ff782d;
+}
+
+/* SECTION 3 */
+.btn-orange {
+  display: inline-block;
+  background: #ff782d;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-orange:hover {
+  opacity: 0.8;
+}
+.section-practice {
+  background-image: url("../image/home/section-3.png");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  border-radius: 20px;
+  color: #fff;
+  margin: 80px 0;
+}
+
+.practice-content {
+  width: 45%;
+  padding-left: 60px;
+}
+
+.section-practice h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.section-practice p {
+  font-size: 20px;
+  width: 400px;
+  color: #777777;
+}
+
+/* SECTION 4 */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 0;
+}
+
+.stat-card {
+  background: #f5f5f5;
+  padding: 40px 90px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  color: #ff782d;
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  color: #000;
+  font-size: 18px;
+}
+
+/* SECTION 5 */
+.section-quality {
+  background-image: url("../image/home/section5.png");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  margin: 80px 0 0;
+}
+
+.quality-content {
+  width: 100%;
+}
+
+.section-quality h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.section-quality p {
+  font-size: 20px;
+  color: #5e5e5e;
+}
+
+.bg-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  pointer-events: none; /* робить відео не клікабельним */
+}
+
+/* SECTION 6: REVIEWS */
+.reviews {
+  text-align: center;
+  padding: 70px 0;
+}
+
+.reviews-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.review-card {
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.review-card .two-lines {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.review-card h4 {
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+.subtext {
+  color: #666;
+  font-size: 14px;
+}
+
+/* SECTION 7 */
+.join {
+  background: url("../image/home/BANNER.png") center/cover no-repeat;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.join-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.join-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-outline-orange {
+  padding: 12px 28px;
+  border: 2px solid #ff782d;
+  color: #ff782d;
+  background: transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.btn-outline-orange:hover {
+  background: #ff782d;
+  color: #fff;
+}
